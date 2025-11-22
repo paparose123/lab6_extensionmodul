@@ -1,0 +1,2 @@
+server zapusk - npm run dev -- --log-to=both
+clear logi and authors i posti - npm run clear
